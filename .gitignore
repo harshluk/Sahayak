@@ -27,6 +27,7 @@ ehthumbs.db
 
 # Build / cache
 # docs/ is intentionally NOT ignored — it holds the production build for GitHub Pages
+frontend/dist/
 .cache/
 .parcel-cache/
 .next/
