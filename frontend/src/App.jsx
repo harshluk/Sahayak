@@ -16,7 +16,7 @@ import SchemeEditor from './admin/SchemeEditor';
 import UserManager from './admin/UserManager';
 import AdminLogin from './admin/AdminLogin';
 import AdminLoginPage from './pages/AdminLoginPage';
-import { sessionStorage } from './utils/localStorage';
+import { appSessionStorage } from './utils/localStorage';
 import './App.css';
 
 function App() {
@@ -33,7 +33,7 @@ function App() {
   const [currentBlog, setCurrentBlog] = useState(null);
 
   useEffect(() => {
-    if (sessionStorage.isActive()) {
+    if (appSessionStorage.isActive()) {
       setIsLoggedIn(true);
     }
   }, []);

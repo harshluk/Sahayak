@@ -1,9 +1,9 @@
 import { useState, useEffect } from 'react';
-import { sessionStorage, activityStorage, preferencesStorage } from '../utils/localStorage';
+import { appSessionStorage, activityStorage, preferencesStorage } from '../utils/localStorage';
 import './Topbar.css';
 
 function Topbar({ currentPage, onNavigate, onLogout }) {
-  const session = sessionStorage.get();
+  const session = appSessionStorage.get();
   const [isDarkMode, setIsDarkMode] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
@@ -15,7 +15,7 @@ function Topbar({ currentPage, onNavigate, onLogout }) {
 
   const handleLogout = () => {
     activityStorage.add({ type: 'logout', description: 'Session ended' });
-    sessionStorage.clear();
+    appSessionStorage.clear();
     onLogout();
   };
 

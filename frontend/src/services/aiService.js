@@ -1,6 +1,6 @@
 // Sahayak Copilot AI Service with OpenRouter Integration
 
-const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY || 'AIzaSyA6yLlzYlQDmSmRfk9nNha6SepnN55lGes';
+const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY || '';
 const GEMINI_BASE_URL = 'https://generativelanguage.googleapis.com/v1beta/openai';
 
 // System prompt defining Sahayak Copilot's personality and scope

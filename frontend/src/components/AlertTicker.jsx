@@ -40,7 +40,7 @@ function AlertTicker({ onOpenBlog }) {
       }}
       role="button"
       tabIndex={0}
-      onKeyPress={(e) => {
+      onKeyDown={(e) => {
         if (e.key === 'Enter' || e.key === ' ') {
           if (currentAlert.blogSlug && typeof onOpenBlog === 'function') {
             onOpenBlog(currentAlert.blogSlug);

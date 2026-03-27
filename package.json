@@ -1,22 +1,14 @@
 {
-  "name": "sahayak-backend",
+  "name": "sahayak",
   "version": "1.0.0",
-  "main": "index.js",
-  "type": "commonjs",
+  "private": true,
+  "description": "Sahayak - Scam Prevention & Government Policy Navigator for Indian Citizens",
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js",
-    "seed:admin": "node scripts/seedAdmin.js"
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "install:all": "cd frontend && npm install && cd ../backend && npm install"
   },
-  "dependencies": {
-    "bcrypt": "^6.0.0",
-    "cors": "^2.8.5",
-    "dotenv": "^17.2.3",
-    "express": "^4.18.2",
-    "jsonwebtoken": "^9.0.3",
-    "mongoose": "^8.0.0"
-  },
-  "devDependencies": {
-    "nodemon": "^3.1.11"
-  }
+  "keywords": ["scam-prevention", "government-schemes", "fir-assistance", "india"],
+  "license": "MIT"
 }

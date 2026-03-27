@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { sessionStorage, activityStorage } from '../utils/localStorage';
+import { appSessionStorage, activityStorage } from '../utils/localStorage';
 import './Login.css';
 
 function Login({ onLoginSuccess }) {
@@ -17,7 +17,7 @@ function Login({ onLoginSuccess }) {
 
   useEffect(() => {
     // Check if session already exists
-    if (sessionStorage.isActive()) {
+    if (appSessionStorage.isActive()) {
       onLoginSuccess();
     }
   }, [onLoginSuccess]);
@@ -85,7 +85,7 @@ function Login({ onLoginSuccess }) {
             isActive: true
           };
           
-          sessionStorage.set(sessionData);
+          appSessionStorage.set(sessionData);
           activityStorage.add({ type: 'login', description: 'Session started' });
           
           setTimeout(() => {
@@ -105,7 +105,7 @@ function Login({ onLoginSuccess }) {
           isActive: true
         };
         
-        sessionStorage.set(sessionData);
+        appSessionStorage.set(sessionData);
         activityStorage.add({ type: 'login', description: 'Session started' });
         
         setTimeout(() => {

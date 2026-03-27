@@ -10,7 +10,7 @@
 - **Government Policy Discovery**: Structured, searchable scheme catalog
 - **FIR Draft Preparation**: Police-ready complaint drafts with guided forms
 - **Real-time Scam Alerts**: Awareness feed for ongoing fraud patterns
-- **AI Copilot (Planned)**: Simplified policy explanation and FIR assistance
+- **AI Copilot**: Gemini-powered policy explanation and FIR assistance
 - **Multi-language Support (Planned)**: Regional language accessibility
 
 ---
@@ -18,7 +18,7 @@
 ## 🛠️ Tech Stack
 
 ### Frontend
-- **React 18** with Vite for fast development
+- **React 19** with Vite for fast development
 - **Vanilla CSS** for calm, trustworthy UI
 - **LocalStorage** for privacy-first data persistence
 
@@ -65,8 +65,8 @@ sahayak-2.0/
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
-cd sahayak-2.0
+git clone https://github.com/harshluk/Sahayak.git
+cd Sahayak
 ```
 
 ### 2. Backend Setup
@@ -283,8 +283,7 @@ NODE_ENV=development
 **Frontend (.env)**
 ```
 VITE_API_BASE_URL=http://localhost:5000
-VITE_APP_NAME=Sahayak
-VITE_APP_VERSION=1.0.0
+VITE_GEMINI_API_KEY=your_gemini_api_key_here
 ```
 
 ---

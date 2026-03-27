@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { draftStorage, activityStorage, sessionStorage } from '../utils/localStorage';
+import { draftStorage, activityStorage, appSessionStorage } from '../utils/localStorage';
 import { incidentTypes } from '../data/mockData';
 import './FIRPage.css';
 
@@ -37,7 +37,7 @@ function FIRPage() {
   };
 
   const handleSaveDraft = () => {
-    const session = sessionStorage.get();
+    const session = appSessionStorage.get();
     const draft = {
       ...formData,
       userId: session?.userId || 'demo-user',

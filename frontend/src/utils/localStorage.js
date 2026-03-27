@@ -11,7 +11,7 @@ const STORAGE_KEYS = {
 };
 
 // Session Management
-export const sessionStorage = {
+export const appSessionStorage = {
   set: (sessionData) => {
     localStorage.setItem(STORAGE_KEYS.SESSION, JSON.stringify(sessionData));
   },
@@ -23,7 +23,7 @@ export const sessionStorage = {
     localStorage.removeItem(STORAGE_KEYS.SESSION);
   },
   isActive: () => {
-    const session = sessionStorage.get();
+    const session = appSessionStorage.get();
     return session && session.isActive;
   }
 };
@@ -201,7 +201,7 @@ export const clearAllData = () => {
 };
 
 export default {
-  session: sessionStorage,
+  session: appSessionStorage,
   drafts: draftStorage,
   bookmarks: bookmarkStorage,
   activity: activityStorage,
